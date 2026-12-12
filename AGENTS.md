@@ -27,11 +27,23 @@
    domain:msftauth.net
    domain:aadcdn.msauth.net
    ```
-3. `.github/workflows/build.yml`:
+3. `data/whitelist` — блок для Wildberries/Ozon (сайты + приложения):
+   ```
+   domain:wbbasket.ru
+   domain:wbstatic.net
+   domain:wbstatic.ru
+   domain:wbcontent.net
+   domain:wb-bank.ru
+   domain:paywb.ru
+   domain:wbpay.ru
+   domain:ozon.com
+   ```
+   ВТБ уже покрыт `domain:vtb.ru`/`vtb.com`/`vtb24.ru` — добавлять не нужно.
+4. `.github/workflows/build.yml`:
    - тег создаётся **после** сборки и пуша `release/`, а не до неё;
    - удалён шаг `Trigger routing update` (требовал чужой `PAT_FOR_ROUTING`).
-4. `data/apple` **не трогали**: App Store (`mzstatic.com`, `apps.apple.com`, `iosapps.itunes.apple.com`) уже есть в исходниках. Проблема была в том, что upstream ставил тег до сборки, и опубликованный `.dat` отставал. У нас тег после сборки — App Store должен быть внутри (проверять: `APPLE` = 98 записей).
-5. `data/category-ads` пока не расширяли: там 2 домена (`ad.mail.ru`, `alt-ad.mail.ru`). Если расширять — только явными рекламными хостами и с тестом, чтобы не сломать приложения.
+5. `data/apple` **не трогали**: App Store (`mzstatic.com`, `apps.apple.com`, `iosapps.itunes.apple.com`) уже есть в исходниках. Проблема была в том, что upstream ставил тег до сборки, и опубликованный `.dat` отставал. У нас тег после сборки — App Store должен быть внутри (проверять: `APPLE` = 98 записей).
+6. `data/category-ads` пока не расширяли: там 2 домена (`ad.mail.ru`, `alt-ad.mail.ru`). Если расширять — только явными рекламными хостами и с тестом, чтобы не сломать приложения.
 
 ## Как работает сборка
 
@@ -94,6 +106,7 @@ shasum -a 256 /tmp/geosite.dat
 - Добавлять `PAT`, SSH-ключи, deploy-job, `chmod 777`, `StrictHostKeyChecking=no`.
 - Ставить тег до сборки (это и была причина «пустых» артефактов upstream).
 - Массово блокировать рекламу без теста: `block` проверяется первым и может сломать вход/оплату.
+- Запускать `buildtools/deduplicate.py` без понимания: он удаляет домены, если все их IP уже в `geoip:direct`, включая наши `sberbank.ru`, `wbbasket.ru`, `ozon.com`.
 - Печатать токены/секреты.
 - Трогать инфраструктуру владельца (серверы, панель, VPN) из этого репозитория.
 

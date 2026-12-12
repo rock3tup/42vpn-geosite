@@ -484,3 +484,26 @@ dbankcloud.ru
 # Sberbank (domain-level direct, covers subdomains)
 domain:sberbank.ru
 domain:sberbank.com
+
+# ---------------------------------------------------------------
+# Wildberries / Ozon / VTB — сайт + мобильные приложения
+# domain: = суффикс, покрывает все поддомены.
+# IP-слой уже в geoip:DIRECT, это страховка на уровне имён (и IPv6).
+# ---------------------------------------------------------------
+
+# Wildberries: CDN картинок и статика
+domain:wbbasket.ru
+domain:wbstatic.net
+domain:wbstatic.ru
+domain:wbcontent.net
+
+# Wildberries: ВБ Банк / WB Pay (отдельные приложения)
+domain:wb-bank.ru
+domain:paywb.ru
+domain:wbpay.ru
+
+# Ozon: .com-домен (тот же RU-периметр)
+domain:ozon.com
+
+# ВТБ не требует добавления: domain:vtb.ru / vtb.com / vtb24.ru уже есть
+# и покрывают sso-app, id, api, pay, 3ds, acs, push-online, mobi-*, m.*
