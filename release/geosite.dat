@@ -1,10 +1,11 @@
 
-–
-APPLEapi-adservices.apple.comappldnld.apple.comapple-icloud.cnappleicloud.cnapplemx-icloud.comapps.apple.comcaptive.apple.com!certs-lb.apple.com.akadns.netcerts.apple.comconfiguration.apple.comcrl-lb.apple.com.akadns.netcrl.apple.comcrl3.digicert.comcrl4.digicert.com%!downloaddispatch.itunes.apple.com#fcs-keys-pub-prod.cdn-apple.comgdmf-ados.apple.comgdmf.apple.comgg.apple.comgs.apple.comgsra.apple.comiad.apple.comiadsdk.apple.comicloud-apple.cnicloud-content.comicloud-isupport.comicloud-sandbox.com	icloud.ch
+ž
+
+APPLEapple-icloud.cn	apple.comappleicloud.cnapplemx-icloud.com!certs-lb.apple.com.akadns.netcrl-lb.apple.com.akadns.netcrl3.digicert.comcrl4.digicert.com#fcs-keys-pub-prod.cdn-apple.comicloud-apple.cnicloud-content.comicloud-isupport.comicloud-sandbox.com	icloud.ch
 icloud.comicloud.com.cn	icloud.de	icloud.ee	icloud.fi	icloud.fr	icloud.hu	icloud.ie	icloud.is	icloud.jp	icloud.lvicloud.net.cn	icloud.om
 icloud.org	icloud.pt	icloud.ro	icloud.se	icloud.si	icloud.sk	icloud.vnicloudads.neticloudapple.cnicloudbox.neticloudbrowser.neticloude.comicloudhome.comicloudmail.neticloudmusic.neticloudnet.neticloudo.com
-icloudo.deicloudo.neticloudos.deicloudos.neticloudpay.neticloudsecure.neticloudsetup.comidentity.apple.comig.apple.comios-icloud.comiosapps.itunes.apple.com
-me.commesu.apple.commyicloud.netmylcloud.netmzstatic.com ocsp-lb.apple.com.akadns.netocsp.apple.comocsp.digicert.cnocsp.digicert.com!ocsp2-lb.apple.com.akadns.netocsp2.apple.comoscdn.apple.comosrecovery.apple.comosxapps.itunes.apple.comphobos.apple.compush.apple.com	qwapi.comskl.apple.comswcdn.apple.comswdist.apple.comswdownload.apple.comswscan.apple.comupdates-http.cdn-apple.comupdates.cdn-apple.comvalid.apple.comwkms-public.apple.com!www-cdn.icloud.com.akadns.netwwwicloud.comxp.apple.com
+icloudo.deicloudo.neticloudos.deicloudos.neticloudpay.neticloudsecure.neticloudsetup.comios-icloud.com
+me.commyicloud.netmylcloud.netmzstatic.com ocsp-lb.apple.com.akadns.netocsp.digicert.cnocsp.digicert.com!ocsp2-lb.apple.com.akadns.net	qwapi.comupdates-http.cdn-apple.comupdates.cdn-apple.com!www-cdn.icloud.com.akadns.netwwwicloud.com
 2
 CATEGORY-ADS
 ad.mail.rualt-ad.mail.ru
@@ -148,12 +149,12 @@ github.dev	github.iogithubapp.comgithubassets.comgithubco
 o.pki.googopal.googleopal.google.com&"proactivebackend-pa.googleapis.com#robinfrontend-pa.googleapis.comsuggestqueries.google.com
 Í
 GOOGLE-PLAY#android-safebrowsing.google.comandroid.clients.google.comapp-measurement.com!connectivitycheck.gstatic.com$ digitalassetlinks.googleapis.com($firebaseinstallations.googleapis.com3/google-ohttp-relay-safebrowsing.fastly-edge.comgoogleads.g.doubleclick.netgoogleplay.comgvt1.com"infinitedata-pa.googleapis.comlh3.googleusercontent.commtalk.google.comota-cache1.googlezip.netota-cache2.googlezip.netota-cache3.googlezip.netota.googlezip.net,(play-apps-features.googleusercontent.complay-fe.googleapis.com!play-lh.googleusercontent.complay.google.complay.googleapis.com'#playconsole.static.usercontent.goog!playgateway-pa.googleapis.com-)playstoregatewayadapter-pa.googleapis.com51prod-lt-playstoregatewayadapter-pa.googleapis.comquake-pa.googleapis.comsafebrowsing.googleapis.com voledevice-pa.googleapis.com
-¯
-	MICROSOFT1drv.com1drv.msaccount.microsoft.comadl.windows.comamupdatedl.microsoft.comapi.cdp.microsoft.comarc-apac.msn.comcrl.microsoft.comdata.microsoft.com#definitionupdates.microsoft.comdownload.microsoft.com'#download.visualstudio.microsoft.com/+frontdoor.bigcatalog.commerce.microsoft.comgamepass.comgo.microsoft.comlivefilestore.comlogin.live.commicrosoftonline.commp.microsoft.commp.microsoft.com.nsatc.net
-msauth.netmscrl.microsoft.commsftauth.net
-msocsp.comntservicepack.microsoft.como-ring.msedge.netocsp.microsoft.com
+Ú
+	MICROSOFT1drv.com1drv.msarc-apac.msn.comgamepass.comlivefilestore.comlogin.live.commicrosoft.commicrosoftonline.commp.microsoft.com.nsatc.net
+msauth.netmsftauth.net
+msocsp.como-ring.msedge.net
 office.com
-office.netoffice365.comonedrive.coonedrive.co.ukonedrive.comonedrive.euonedrive.live.comonedrive.netonedrive.orgoneocsp.microsoft.comorithegame.comoutlook.comrenovacionxboxlive.com"skydrivesync.policies.live.net"smartscreen-prod.microsoft.comspo-ring.msedge.netstats.microsoft.comstorage.live.comstore.core.windows.nettellmewhygame.comupdate.microsoft.com#update.microsoft.com.akadns.netwindows.com.akadns.netwindowsupdate.comwindowsupdate.microsoft.com!wns.notify.trafficmanager.netwns.windows.comws.microsoft.comwustat.windows.comxboxxbox.coxbox.euxbox.org
+office.netoffice365.comonedrive.coonedrive.co.ukonedrive.comonedrive.euonedrive.live.comonedrive.netonedrive.orgorithegame.comoutlook.comrenovacionxboxlive.com"skydrivesync.policies.live.netspo-ring.msedge.netstorage.live.comstore.core.windows.nettellmewhygame.com#update.microsoft.com.akadns.netwindows.comwindows.com.akadns.netwindowsupdate.com!wns.notify.trafficmanager.netxboxxbox.coxbox.comxbox.euxbox.org
 xbox360.coxbox360.com
 xbox360.euxbox360.org
 xboxab.comxboxgamepass.comxboxgamestudios.com
@@ -228,7 +229,7 @@ zer0day.tozone-torrent.net
 y
 
 TWITCH-ADSads.twitch.tvgql.twitch.tvplaylist.ttvnw.netstatic-cdn.jtvnw.netusher.ttvnw.net
-¢=
+À>
 	WHITELIST1c-bitrix.ru	1c.ru1cfresh.com	1cloud.ru1internet.tv2gis.ae2gis.am2gis.az2gis.by2gis.com2gis.com.cy2gis.cz2gis.ge2gis.kg2gis.kz2gis.ru2gis.tj2gis.ua2gis.uz
 2ip.ru	47news.ru4meeting.me
 5ka.ru5post.market
@@ -260,7 +261,7 @@ karelia.rukaspersky.comkaspersky.rukazan.rukazanexpress.
 khv.rukinopoisk.rukirov.ru	koenig.rukommersant.rukostroma.ru	kp.rukrasnodar.sukrasnoyarsk.ru
 krasyar.ru
 krd.ru
-kremlin.rukuban.rukuper.ru	kurgan.rukursk.rulead-pro2023.onlinelemanapro.ru	lenta.comlenta.ru
+kremlin.rukuban.rukuper.ru	kurgan.rukursk.ru	lamoda.rulead-pro2023.onlinelemanapro.ru	lenta.comlenta.ru
 lipetsk.ru	lmru.techlumiflex.ru
 magadan.ru	magnit.rumail.ru
 mari-el.rumari.ru	marine.ru
@@ -270,25 +271,27 @@ medtrum.ru
 megafon.rumegamarket.rumegamarket.techmemealerts.com	mgfoms.ru
 mil.rumirpayonline.rumiya-news.online	mm.rumnogolososya.rumoex.commordovia.ru
 mos.ru	mosreg.ru	mradx.net
-mts.rumtsdengi.rumurmansk.rumvk.commyapelsin.rumycdn.memymts.ru
+mts.rumtsdengi.rumurmansk.ru	mvideo.rumvk.commyapelsin.rumycdn.memymts.ru
 nalchik.runalog.ru
 naydex.netnbki.runetmonet.co	nn.ru
 nov.runovosibirsk.ru
 nsk.runspk.ru	ok.ruokcdn.ru
-okko.sportokko.tv	okolo.appomsk.ruoneme.ru
+okko.sportokko.tv	okolo.appomsk.ruoneme.ruopen.ru
 orb.ruoryol.ruozon.comozon.ruozone.ruozonusercontent.compaywb.rupenza.ruperekrestok.ruperm.ru	pochta.ru	psbank.ru	psblog.rupsk
 psk.rupskov.ru
 ptz.ru
-qms.ru
+qms.ruraiffeisen.ru
 rambler.ru
 rbc.rures-nsdi.rurkomi.ru
 rnd.rurostaxi.orgrostelecom.rurshb.rursscenter.cloud	rt.ru	rtbcdn.rurussiacalling.com	rutube.rurutubelist.ru	ryazan.rurzd-bonus.ru
-rzd.rusakhalin.ru	samara.ru
+rzd.ru	s7.rus7airlines.netsakhalin.ru	samara.ru
+samokat.ru
 saratov.rusberbank.comsberbank.rusbermarket.rusbermegamarket.ru	sbpgpb.ru
-sev.rusevastopol.rusimbirsk.rusistema-capital.comsmolensk.ru
+sev.rusevastopol.rusimbirsk.rusistema-capital.comsmolensk.rusovcombank.ru
 spb.ruspvb.rustatic-storage.netstavropol.ru
 stv.ru	surgut.rusvoy.academy	t2.ru	tambov.rutamtam.chattatarstan.rutaximaxim.ru
-taxsee.comtbank-online.comtele2.rutimeweb.cloudtimeweb.com	tips.tipstnt-online.rutochka-tech.com
+taxsee.comtbank-online.comtbank.rutele2.rutimeweb.cloudtimeweb.com
+tinkoff.ru	tips.tipstnt-online.rutochka-tech.com
 tochka.com
 tom.rutomsk.rutopdelivery.ru
 trbcdn.nettsaritsyn.ru
