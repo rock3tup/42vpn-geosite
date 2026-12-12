@@ -65,3 +65,15 @@ domain:xboxplayanywhere.com
 domain:xboxservices.com
 domain:xboxstudios.com
 domain:xbx.lv
+
+# Microsoft login / Office 365
+domain:microsoftonline.com
+domain:office.com
+domain:office365.com
+domain:office.net
+domain:outlook.com
+domain:login.live.com
+domain:account.microsoft.com
+domain:msauth.net
+domain:msftauth.net
+domain:aadcdn.msauth.net

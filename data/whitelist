@@ -480,3 +480,7 @@ ican-sinocare.ru
 freestylediabetes.ru
 rsscenter.cloud
 dbankcloud.ru
+
+# Sberbank (domain-level direct, covers subdomains)
+domain:sberbank.ru
+domain:sberbank.com
