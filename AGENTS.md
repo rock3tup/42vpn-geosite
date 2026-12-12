@@ -51,8 +51,8 @@
 - Клонирует `v2fly/domain-list-community`, копирует туда `data/*`, собирает `dlc.dat` → `geosite.dat`, затем `.mrs` (mihomo) и `.srs` (sing-box), tag + Release.
 - Push в форк может не запускать workflow. Запускать вручную:
   ```bash
-  gh workflow run build.yml -R rock3tup/roscomvpn-geosite --ref master
-  gh run list -R rock3tup/roscomvpn-geosite -L 3
+  gh workflow run build.yml -R rock3tup/42vpn-geosite --ref master
+  gh run list -R rock3tup/42vpn-geosite -L 3
   ```
 - Формат тега: `YYYYMMDDHHMM` (12 цифр).
 
@@ -61,9 +61,9 @@
 ```bash
 TAG=<tag>
 curl -fsSL -o /tmp/geosite.dat \
-  "https://github.com/rock3tup/roscomvpn-geosite/releases/download/${TAG}/geosite.dat"
+  "https://github.com/rock3tup/42vpn-geosite/releases/download/${TAG}/geosite.dat"
 curl -fsSL \
-  "https://github.com/rock3tup/roscomvpn-geosite/releases/download/${TAG}/geosite.dat.sha256"
+  "https://github.com/rock3tup/42vpn-geosite/releases/download/${TAG}/geosite.dat.sha256"
 shasum -a 256 /tmp/geosite.dat
 ```
 
@@ -75,10 +75,10 @@ shasum -a 256 /tmp/geosite.dat
 
 ## URL для клиентов
 
-- Предпочтительно: `https://cdn.jsdelivr.net/gh/rock3tup/roscomvpn-geosite@<tag>/release/geosite.dat`
+- Предпочтительно: `https://cdn.jsdelivr.net/gh/rock3tup/42vpn-geosite@<tag>/release/geosite.dat`
   - Работает только если тег создан после сборки (сейчас так).
   - Сверять sha256 с release asset.
-- Если jsDelivr отдаёт старое: `https://github.com/rock3tup/roscomvpn-geosite/releases/download/<tag>/geosite.dat`.
+- Если jsDelivr отдаёт старое: `https://github.com/rock3tup/42vpn-geosite/releases/download/<tag>/geosite.dat`.
 - `@release` branch через jsDelivr не использовать (404).
 - `@master/release/...` рабочий, но mutable.
 
@@ -98,7 +98,7 @@ shasum -a 256 /tmp/geosite.dat
 ## Откат
 
 - Не удалять старые теги/релизы.
-- Вернуть предыдущий тег в `rock3tup/roscomvpn-routing` (`HAPP/*.JSON`, поле `Geositeurl`).
+- Вернуть предыдущий тег в `rock3tup/42vpn-routing` (`HAPP/*.JSON`, поле `Geositeurl`).
 - Клиенты перечитают профиль после обновления подписки.
 
 ## Запрещено
@@ -113,4 +113,4 @@ shasum -a 256 /tmp/geosite.dat
 ## Полезное
 
 - Upstream: https://github.com/hydraponique/roscomvpn-geosite
-- Сестринские форки: `rock3tup/roscomvpn-geoip`, `rock3tup/roscomvpn-routing`.
+- Сестринские форки: `rock3tup/42vpn-geoip`, `rock3tup/42vpn-routing`.
