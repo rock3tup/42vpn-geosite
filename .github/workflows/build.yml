@@ -46,19 +46,6 @@ jobs:
           DAILY_TAG=$(date +%Y%m%d%H%M)
           echo "DAILY_TAG=$DAILY_TAG" >> $GITHUB_ENV
 
-      - name: Create Tag
-        if: github.ref_name == 'master'
-        uses: actions/github-script@v8
-        with:
-          script: |
-            const { DAILY_TAG } = process.env
-            await github.rest.git.createRef({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              ref: `refs/tags/${DAILY_TAG}`,
-              sha: context.sha
-            })
-
       - name: Build geosite.dat
         run: |
           set -euo pipefail
@@ -263,6 +250,13 @@ jobs:
           git commit -m "Release ${{ env.DAILY_TAG }}" || echo "No changes to commit"
           git push origin master
 
+      - name: MASTER Create Tag after build
+        if: github.ref_name == 'master'
+        run: |
+          set -euo pipefail
+          git tag "$DAILY_TAG"
+          git push origin "$DAILY_TAG"
+
       - name: MASTER Publish GitHub Release
         if: github.ref_name == 'master'
         uses: softprops/action-gh-release@v1
@@ -331,10 +325,3 @@ jobs:
             ${{ env.CURL }} -i "https://purge.jsdelivr.net/gh/${{ github.repository }}@test-release/${rel}"
           done
 
-      - name: Trigger routing update
-        if: success() && github.ref_name == 'master'
-        uses: peter-evans/repository-dispatch@v3
-        with:
-          token: ${{ secrets.PAT_FOR_ROUTING }}
-          repository: hydraponique/roscomvpn-routing
-          event-type: update-routing-configs
