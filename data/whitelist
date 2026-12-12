@@ -507,3 +507,35 @@ domain:ozon.com
 
 # ВТБ не требует добавления: domain:vtb.ru / vtb.com / vtb24.ru уже есть
 # и покрывают sso-app, id, api, pay, 3ds, acs, push-online, mobi-*, m.*
+
+# ---------------------------------------------------------------
+# 42VPN patches 2026-12-12: банки, ритейл, авиа
+# Добавлено после аудита инвариантов (autopilot/validate).
+# domain: = суффикс, покрывает поддомены.
+# ---------------------------------------------------------------
+
+# Т-Банк (Тинькофф): апексы
+domain:tbank.ru
+domain:tinkoff.ru
+
+# Совкомбанк
+domain:sovcombank.ru
+
+# Райффайзенбанк
+domain:raiffeisen.ru
+
+# Банк «Открытие»
+domain:open.ru
+
+# Lamoda
+domain:lamoda.ru
+
+# М.Видео
+domain:mvideo.ru
+
+# Самокат
+domain:samokat.ru
+
+# S7 Airlines
+domain:s7.ru
+domain:s7airlines.net

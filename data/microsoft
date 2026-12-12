@@ -77,3 +77,6 @@ domain:account.microsoft.com
 domain:msauth.net
 domain:msftauth.net
 domain:aadcdn.msauth.net
+domain:microsoft.com
+domain:windows.com
+domain:xbox.com
