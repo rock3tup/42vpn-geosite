@@ -539,3 +539,8 @@ domain:samokat.ru
 # S7 Airlines
 domain:s7.ru
 domain:s7airlines.net
+
+# VDSina: сайт, личный кабинет и API (.ru и .com — одна компания)
+# domain: = суффикс, покрывает cp., api., api2., push., www. и т.д.
+domain:vdsina.ru
+domain:vdsina.com

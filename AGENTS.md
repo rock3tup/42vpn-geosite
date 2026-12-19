@@ -44,6 +44,12 @@
    - удалён шаг `Trigger routing update` (требовал чужой `PAT_FOR_ROUTING`).
 5. `data/apple` **не трогали**: App Store (`mzstatic.com`, `apps.apple.com`, `iosapps.itunes.apple.com`) уже есть в исходниках. Проблема была в том, что upstream ставил тег до сборки, и опубликованный `.dat` отставал. У нас тег после сборки — App Store должен быть внутри (проверять: `APPLE` = 98 записей).
 6. `data/category-ads` пока не расширяли: там 2 домена (`ad.mail.ru`, `alt-ad.mail.ru`). Если расширять — только явными рекламными хостами и с тестом, чтобы не сломать приложения.
+7. `data/whitelist` — VDSina (2026-12-19): сайт, личный кабинет и API напрямую, чтобы кабинет не блокировал запросы с VPN-адреса:
+   ```
+   domain:vdsina.ru
+   domain:vdsina.com
+   ```
+   `domain:` — суффикс, покрывает `cp.`, `api.`, `api2.`, `push.`, `www.` и остальные поддомены. Оба контура принадлежат одной компании (сертификаты `*.vdsina.ru` и `*.vdsina.com`).
 
 ## Как работает сборка
 
@@ -70,7 +76,7 @@ shasum -a 256 /tmp/geosite.dat
 Проверить обязательные записи:
 - `APPLE`: `mzstatic.com`, `apps.apple.com`, `iosapps.itunes.apple.com`; ожидаемое число записей — 98.
 - `MICROSOFT`: `microsoftonline.com`, `office.com`, `outlook.com`; ожидаемо ≥ 75.
-- `WHITELIST`: `sberbank.ru`, `sberbank.com`; ожидаемо ≥ 467.
+- `WHITELIST`: `sberbank.ru`, `sberbank.com`, `vdsina.ru`, `vdsina.com`; ожидаемо ≥ 475 (после VDSina — 487).
 - `CATEGORY-ADS`: 2 домена (пока).
 
 ## URL для клиентов
